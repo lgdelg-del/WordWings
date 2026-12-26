@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#5b4bdb"><title>WordWings — Classroom Language Adventure</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#5b4bdb"><title>WordWings v6.3 — Classroom Language Adventure</title>
 <style>
 :root{--ink:#20204a;--purple:#5b4bdb;--violet:#806cf2;--pink:#ff6fae;--yellow:#ffd45c;--mint:#64d9bd;--sky:#6ec9ff;--paper:#fffdf8;--soft:#f2f0ff;--line:#e6e1ff;--shadow:0 10px 28px #3b2b8a18}*{box-sizing:border-box}body{margin:0;background:linear-gradient(150deg,#f7f3ff 0%,#effaff 48%,#fff8e8 100%);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,-apple-system,sans-serif;min-height:100vh}button,select,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:17px;padding:13px 17px;font-weight:850;min-height:48px;box-shadow:0 4px 0 #28205a18;transition:transform .12s}button:active{transform:translateY(2px);box-shadow:0 2px 0 #28205a18}button:disabled{opacity:.5;cursor:not-allowed}.app{max-width:1040px;margin:auto;padding:14px 16px 40px}header{display:flex;align-items:center;gap:13px;padding:14px 8px 18px}.brandmark{width:64px;height:64px;flex:0 0 64px;border-radius:22px;background:linear-gradient(145deg,var(--purple),var(--pink));display:grid;place-items:center;color:white;font-size:34px;box-shadow:var(--shadow)}h1{font-size:clamp(25px,5vw,36px);line-height:1;margin:0;letter-spacing:-1px}header p{margin:6px 0 0;color:#69658f;font-weight:650}.starpill{margin-left:auto;background:#fff;border:2px solid var(--line);border-radius:30px;padding:9px 13px;font-weight:900;white-space:nowrap}.hero{background:linear-gradient(115deg,#5b4bdb,#806cf2 58%,#a18bff);border-radius:28px;color:#fff;padding:22px;display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;box-shadow:var(--shadow);overflow:hidden;position:relative}.hero h2{font-size:clamp(23px,4vw,32px);margin:0 0 7px}.hero p{margin:0;max-width:590px;color:#f1efff;font-weight:650;line-height:1.45}.mascot{font-size:76px;filter:drop-shadow(0 8px 4px #32208055);transform:rotate(7deg);padding:0 15px}.controls,.card{background:var(--paper);border:2px solid #fff;border-radius:24px;padding:18px;margin-top:15px;box-shadow:var(--shadow)}.topgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:13px;font-weight:900;color:#706a9b;margin-bottom:6px}.field select,.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px;background:#fff;color:var(--ink);outline:none}.field select:focus,.field input:focus,.field textarea:focus{border-color:var(--violet)}.modebar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.modebtn{background:#f0edff;color:#5044a8;font-size:17px}.modebtn.active{background:var(--yellow);color:#493500;box-shadow:0 4px 0 #d3a62c}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.cardhead h3{margin:0;font-size:21px}.tag{border-radius:30px;background:#e8fbf5;color:#14785f;padding:7px 11px;font-size:12px;font-weight:900}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.speechbox{background:#f7f5ff;border:2px dashed #d9d2ff;border-radius:20px;padding:15px;min-height:142px}.speechbox.output{background:#effcf8;border-color:#c4f1e4}.speechbox label{display:block;font-size:13px;font-weight:900;color:#77709e;margin-bottom:8px}.speechbox textarea{width:100%;min-height:86px;resize:vertical;border:0;background:transparent;outline:none;color:var(--ink);font-size:21px;line-height:1.35;font-weight:700}.speechbox .translated{font-size:clamp(22px,4vw,30px);font-weight:900;line-height:1.3;min-height:86px;white-space:pre-wrap;overflow-wrap:anywhere}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.primary{background:var(--purple);color:#fff}.pink{background:var(--pink);color:#fff}.mint{background:var(--mint);color:#114f48}.yellow{background:var(--yellow);color:#553e00}.pale{background:#eeebff;color:#4d42a0}.listen{font-size:17px;padding:15px 19px}.hint{font-size:13px;color:#77739b;line-height:1.45;margin:10px 2px 0}.status{display:inline-flex;gap:7px;align-items:center;border-radius:30px;padding:8px 12px;background:#f1efff;color:#5a5195;font-weight:800;font-size:12px;margin-top:10px}.status.good{background:#e6fbf3;color:#14775d}.status.warn{background:#fff3d7;color:#7d5800}.practice{background:linear-gradient(120deg,#fff4d6,#fff0f7);border-color:#fff}.practiceword{text-align:center;background:#fff;border:2px solid #ffe0a0;border-radius:20px;padding:16px}.practiceword strong{display:block;font-size:clamp(34px,7vw,48px);color:#5b4bdb}.practiceword span{font-weight:750;color:#77709b}.phrasechips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#eaf7ff;color:#215b83;border:2px solid #d5efff;padding:10px 13px;border-radius:30px;box-shadow:none}.chip:active{transform:scale(.98)}.historyitem{border-top:1px solid #eeeafc;padding:11px 2px}.historyitem b{display:block}.historyitem span{display:block;color:#655f8e;margin-top:3px}.hidden{display:none!important}.parentdetails{margin-top:15px}.parentdetails summary{font-weight:900;color:#625b92;cursor:pointer;padding:6px}.parentdetails .card{box-shadow:none;background:#f8f7ff}.footer{text-align:center;color:#8580a7;font-size:12px;padding:18px 5px}.tiny{font-size:12px;color:#77739b}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#28204f;color:#fff;padding:12px 17px;border-radius:14px;box-shadow:var(--shadow);z-index:5;max-width:90%;text-align:center}.spark{color:#f6b700}@media(max-width:650px){.app{padding:9px 10px 28px}header{padding:10px 4px 14px}.brandmark{width:54px;height:54px;flex-basis:54px;font-size:29px;border-radius:18px}.starpill{font-size:12px;padding:7px 9px}.hero{padding:18px;border-radius:23px}.mascot{font-size:55px;padding:0}.topgrid,.two{grid-template-columns:1fr}.controls,.card{padding:15px;border-radius:21px}.speechbox{min-height:130px}.actions button{flex:1}.modebtn{font-size:15px}}
 
@@ -27,22 +27,23 @@
 <section class="card"><div class="cardhead"><h3>🧩 Try a classroom phrase</h3><span class="tag">Tap to try</span></div><div class="phrasechips" id="phraseChips"></div><div class="actions"><button id="addPhraseToggle" class="pale">＋ Add my own phrase</button></div><div id="addPhraseArea" class="hidden" style="margin-top:12px"><div class="field"><label for="customPhrase">Your phrase</label><input id="customPhrase" placeholder="Write a phrase to practice"></div><div class="actions"><button id="savePhrase" class="mint">Save phrase</button></div></div></section>
 <section class="card"><div class="cardhead"><h3>📚 Our conversation</h3><button id="clearHistory" class="pale">Clear</button></div><div id="history"><p class="hint">Your translations will appear here.</p></div></section>
 <details class="parentdetails"><summary>🔧 Teacher & family settings</summary><section class="card"><p class="hint">These details are for setup and testing. Students can use the big Speak and Translate buttons above.</p><div class="field"><label for="voice">Student voice · Portuguese / Spanish</label><select id="voice"></select><div class="actions"><button id="previewTargetVoice" class="pale">🔊 Preview student voice</button></div></div><div class="field" style="margin-top:10px"><label for="studentVoice">Teacher English voice</label><select id="studentVoice"></select><div class="actions"><button id="previewEnglishVoice" class="pale">🔊 Preview English voice</button></div></div><p class="hint" id="voiceHint" aria-live="polite">Looking for the clearest voices available on this device…</p><div class="actions"><button id="testMic" class="pale">Test microphone</button><button id="stopSpeech" class="pale">Stop voice</button></div><div class="status" id="micStatus">Microphone status has not been checked.</div><p class="hint">On iPad, speech-to-text support depends on the browser and iPadOS version. If the microphone button is unavailable, type a message and tap Translate. Voice playback uses voices available on the device. Preview the options in Teacher & family settings; some devices provide more natural voices than others.</p></section></details>
-<div class="footer">WordWings • A kinder, more connected classroom 💜</div></div><div id="toast" class="toast hidden" role="status"></div>
+<div class="footer">WordWings v6.3 • A kinder, more connected classroom 💜</div></div><div id="toast" class="toast hidden" role="status"></div>
 <script>
 (()=>{
 const $=id=>document.getElementById(id);const langs={
 'pt-BR':{name:'Português (Brasil)',api:'pt',rec:'pt-BR',voice:/pt[-_]?BR|Brazil|Portugu[eê]s/i,practice:[['Olá!','Hello!'],['Bom dia!','Good morning!'],['Obrigado!','Thank you!'],['Por favor.','Please.'],['Eu não entendo.','I do not understand.'],['Você fala português?','Do you speak Portuguese?'],['Tenho uma pergunta.','I have a question.']]},
 'es-ES':{name:'Español',api:'es',rec:'es-ES',voice:/es[-_]?ES|Spanish|Español/i,practice:[['¡Hola!','Hello!'],['¡Buenos días!','Good morning!'],['¡Gracias!','Thank you!'],['Por favor.','Please.'],['No entiendo.','I do not understand.'],['¿Hablas español?','Do you speak Spanish?'],['Tengo una pregunta.','I have a question.']]}}
-const $lang=()=>langs[$('language').value];const storage={get(k,d=''){try{return localStorage.getItem(k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};let voices=[],history=[],stars=Number(storage.get('ww_stars','0')||0),idx=0,recognition=null,custom=[];const phrases={
+const $lang=()=>langs[$('language').value];const storage={get(k,d=''){try{return localStorage.getItem(k)??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};let voices=[],history=[],stars=Number(storage.get('ww_stars','0')||0),idx=0,recognition=null,custom=[],translationRequest=0;const phrases={
 'pt-BR':['Você fala português?','Eu não entendo.','Tenho uma pergunta.','Pode repetir, por favor?','Obrigado por me ajudar.','Como se diz isso em inglês?'],
 'es-ES':['¿Hablas español?','No entiendo.','Tengo una pregunta.','¿Puede repetir, por favor?','Gracias por ayudarme.','¿Cómo se dice esto en inglés?']};
 const dictionary={
 'pt-BR':{'voce fala portugues?':'Do you speak Portuguese?','você fala português?':'Do you speak Portuguese?','eu nao entendo.':'I do not understand.','eu não entendo.':'I do not understand.','eu nao entendo':'I do not understand.','eu não entendo':'I do not understand.','tenho uma pergunta.':'I have a question.','tenho uma pergunta':'I have a question.','pode repetir, por favor?':'Can you repeat that, please?','pode repetir por favor?':'Can you repeat that, please?','obrigado!':'Thank you!','obrigada!':'Thank you!','bom dia!':'Good morning!','ola!':'Hello!','olá!':'Hello!','por favor.':'Please.','onde fica o banheiro?':'Where is the bathroom?','eu preciso de ajuda.':'I need help.','estou com fome.':'I am hungry.','como se diz isso em ingles?':'How do you say this in English?','como se diz isso em inglês?':'How do you say this in English?','obrigado por me ajudar.':'Thank you for helping me.','voce pode me ajudar?':'Can you help me?','você pode me ajudar?':'Can you help me?'},
 'es-ES':{'¿hablas español?':'Do you speak Spanish?','no entiendo.':'I do not understand.','no entiendo':'I do not understand.','tengo una pregunta.':'I have a question.','¿puede repetir, por favor?':'Can you repeat that, please?','gracias.':'Thank you.','¡gracias!':'Thank you!','¡hola!':'Hello!','buenos días.':'Good morning.','por favor.':'Please.','¿dónde está el baño?':'Where is the bathroom?','necesito ayuda.':'I need help.','tengo hambre.':'I am hungry.','¿cómo se dice esto en inglés?':'How do you say this in English?','gracias por ayudarme.':'Thank you for helping me.'}}
 const teacherDictionary={
-'pt-BR':{'good morning!':'Bom dia!','good morning everyone.':'Bom dia a todos.','please sit down.':'Por favor, sentem-se.','does anyone have a question?':'Alguém tem alguma pergunta?','do you understand?':'Vocês entenderam?','great job!':'Muito bem!','thank you for sharing.':'Obrigado por compartilhar.','please open your book.':'Por favor, abram o livro.','can you repeat that, please?':'Pode repetir, por favor?','welcome to class!':'Bem-vindos à aula!'},
-'es-ES':{'good morning!':'¡Buenos días!','good morning everyone.':'Buenos días a todos.','please sit down.':'Por favor, siéntense.','does anyone have a question?':'¿Alguien tiene alguna pregunta?','do you understand?':'¿Entienden?','great job!':'¡Muy bien!','thank you for sharing.':'Gracias por compartir.','please open your book.':'Por favor, abran el libro.','can you repeat that, please?':'¿Puede repetir eso, por favor?','welcome to class!':'¡Bienvenidos a clase!'}};
+'pt-BR':{'hello':'Olá!','hello!':'Olá!','hi':'Oi!','hi!':'Oi!','good morning':'Bom dia!','good morning!':'Bom dia!','good morning everyone.':'Bom dia a todos.','please sit down.':'Por favor, sentem-se.','does anyone have a question?':'Alguém tem alguma pergunta?','do you understand?':'Vocês entenderam?','great job!':'Muito bem!','thank you for sharing.':'Obrigado por compartilhar.','please open your book.':'Por favor, abram o livro.','can you repeat that, please?':'Pode repetir, por favor?','welcome to class!':'Bem-vindos à aula!'},
+'es-ES':{'hello':'¡Hola!','hello!':'¡Hola!','hi':'¡Hola!','hi!':'¡Hola!','good morning':'¡Buenos días!','good morning!':'¡Buenos días!','good morning everyone.':'Buenos días a todos.','please sit down.':'Por favor, siéntense.','does anyone have a question?':'¿Alguien tiene alguna pregunta?','do you understand?':'¿Entienden?','great job!':'¡Muy bien!','thank you for sharing.':'Gracias por compartir.','please open your book.':'Por favor, abran el libro.','can you repeat that, please?':'¿Puede repetir eso, por favor?','welcome to class!':'¡Bienvenidos a clase!'}};
 function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[¿¡]/g,'').replace(/\s+/g,' ').trim()}
+function dictionaryLookup(dict,text){const key=norm(text);for(const [phrase,meaning] of Object.entries(dict||{})){if(norm(phrase)===key)return meaning;}return ''}
 function setStatus(id,msg,kind=''){const e=$(id);e.textContent=msg;e.className='status '+kind}
 function toast(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),2400)}
 function voiceLanguageMatches(v,kind){const lang=(v.lang||'').toLowerCase().replace('_','-');if(kind==='english')return lang==='en-us'||lang.startsWith('en-')||lang==='en';return $lang().rec.toLowerCase()==='pt-br'?(lang==='pt-br'||lang==='pt'||/portuguese|brasil|brazil/i.test(v.name+' '+v.lang)):(lang.startsWith('es-')||lang==='es'||/spanish|español/i.test(v.name+' '+v.lang));}
@@ -51,36 +52,257 @@ function voiceOptionValue(v){return v.voiceURI||((v.name||'')+'|'+(v.lang||''));
 function selectedVoice(id){const val=$(id).value;return voices.find(v=>voiceOptionValue(v)===val)||null;}
 function loadVoices(){if(!('speechSynthesis' in window)){ $('voiceHint').textContent='Voice playback is not supported in this browser.';return;}voices=speechSynthesis.getVoices()||[];const specs=[['voice','target'],['studentVoice','english']];specs.forEach(([id,kind])=>{const sel=$(id),saved=storage.get('ww_voice_'+id,''),old=sel.value||saved;const matches=voices.filter(v=>voiceLanguageMatches(v,kind)).sort((a,b)=>voiceScore(b,kind)-voiceScore(a,kind));sel.innerHTML='';matches.forEach((v,i)=>{const o=document.createElement('option');o.value=voiceOptionValue(v);o.textContent=(i===0?'★ Recommended · ':'')+v.name+' ('+v.lang+')';sel.appendChild(o)});if(!matches.length){const o=document.createElement('option');o.value='';o.textContent='Use device default voice';sel.appendChild(o);}if([...sel.options].some(o=>o.value===old))sel.value=old;else if(matches.length)sel.selectedIndex=0;});const targetCount=voices.filter(v=>voiceLanguageMatches(v,'target')).length,englishCount=voices.filter(v=>voiceLanguageMatches(v,'english')).length;$('voiceHint').textContent=targetCount&&englishCount?'★ Recommended voices are listed first. Choose Preview to hear each voice. Voice quality and availability depend on your device.':(!targetCount?'No matching '+$lang().name+' voice was found. WordWings will ask the device for its default voice. ':'')+(!englishCount?' No English voice was found; the device default will be used.':'');}
 if('speechSynthesis' in window){speechSynthesis.onvoiceschanged=loadVoices;loadVoices();}else{$('voiceHint').textContent='This browser does not support spoken audio.';}
-function speak(text,target){if(!text||!('speechSynthesis' in window))return;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.rate=Number($('speed').value);const v=selectedVoice(target==='target'?'voice':'studentVoice');if(v){u.voice=v;u.lang=v.lang||($lang().rec);}else u.lang=target==='target'?$lang().rec:'en-US';speechSynthesis.speak(u)}
+function speak(text,target){if(!String(text||'').trim())return;if(!('speechSynthesis' in window)||typeof SpeechSynthesisUtterance==='undefined'){toast('Audio playback is not supported in this browser.');return;}try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(String(text));u.rate=Number($('speed').value)||1;const v=selectedVoice(target==='target'?'voice':'studentVoice');if(v){u.voice=v;u.lang=v.lang||($lang().rec);}else u.lang=target==='target'?$lang().rec:'en-US';u.onerror=()=>{const statusId=$('studentPanel')&&!$('studentPanel').classList.contains('hidden')?'studentStatus':'teacherStatus';setStatus(statusId,'Audio could not play. Check the device volume and available voices.','warn');};speechSynthesis.speak(u);}catch(e){toast('Could not play audio. Check browser sound settings.');}}
 function previewVoice(kind){const target=kind==='target',sample=target?($('language').value==='pt-BR'?'Olá! Que bom ter você aqui. Vamos aprender juntos!':'¡Hola! Me alegra que estés aquí. ¡Vamos a aprender juntos!'):'Hello! Welcome to our classroom. I am happy you are here. Let us learn together.';speak(sample,kind);toast('Playing a voice sample…');}
 $('previewTargetVoice').onclick=()=>previewVoice('target');$('previewEnglishVoice').onclick=()=>previewVoice('english');['voice','studentVoice'].forEach(id=>$(id).addEventListener('change',()=>storage.set('ww_voice_'+id,$(id).value)));
-async function translate(text,isTeacher){text=String(text||'').trim();if(!text){toast('Write or say a message first!');return}let out='',l=$lang(),target=isTeacher?'teacherTarget':'studentTarget';$(target).textContent='✨ Finding the right words…';let key=norm(text);let exact=isTeacher?teacherDictionary[$('language').value][key]:dictionary[$('language').value][key];if(exact)out=exact;
-if(!out){let from=isTeacher?'en':l.api,to=isTeacher?l.api:'en';try{let url='https://translate.googleapis.com/translate_a/single?client=gtx&sl='+from+'&tl='+to+'&dt=t&q='+encodeURIComponent(text);let r=await fetch(url);if(r.ok){let d=await r.json();out=(d[0]||[]).map(x=>x&&x[0]||'').join('').trim()}}catch(e){}}
+async function requestTranslation(text,from,to){
+  const endpoint='https://translate.googleapis.com/translate_a/single';
+  const url=endpoint+'?client=gtx&sl='+encodeURIComponent(from)+'&tl='+encodeURIComponent(to)+'&dt=t&q='+encodeURIComponent(text);
+  let lastError=null;
+  for(let attempt=0;attempt<2;attempt++){
+    const controller=typeof AbortController!=='undefined'?new AbortController():null;
+    let timeout=null;
+    try{
+      if(controller) timeout=setTimeout(()=>controller.abort(),15000);
+      const response=await fetch(url,{
+        method:'GET',
+        cache:'no-store',
+        headers:{'Accept':'application/json'},
+        ...(controller?{signal:controller.signal}:{})
+      });
+      if(!response.ok){
+        const err=new Error('HTTP_'+response.status);
+        err.kind=response.status===429?'rate':(response.status>=500?'service':'http');
+        throw err;
+      }
+      const data=await response.json();
+      const translated=Array.isArray(data)&&Array.isArray(data[0])
+        ?data[0].map(part=>part&&typeof part[0]==='string'?part[0]:'').join('').trim()
+        :'';
+      if(!translated) {
+        const err=new Error('EMPTY_TRANSLATION');
+        err.kind='empty';
+        throw err;
+      }
+      return translated;
+    }catch(error){
+      lastError=error;
+      const retryable=error.name==='AbortError'||error.kind==='rate'||error.kind==='service'||
+        (!error.kind && (error instanceof TypeError || error.name==='TypeError'));
+      if(attempt===0&&retryable){
+        await new Promise(resolve=>setTimeout(resolve,500));
+        continue;
+      }
+      break;
+    }finally{
+      if(timeout!==null)clearTimeout(timeout);
+    }
+  }
+  if(lastError&&lastError.name==='AbortError') {
+    const err=new Error('TIMEOUT');err.kind='timeout';throw err;
+  }
+  throw lastError||new Error('TRANSLATION_FAILED');
+}
 
-if(!out){$(target).textContent='I could not find a translation. Try a shorter message or check the internet.';setStatus(isTeacher?'teacherStatus':'studentStatus','🌧️ Translation needs an internet connection.','warn');return}
-$(target).textContent=out;let sourceId=isTeacher?'teacherSource':'studentSource';history.unshift({from:text,to:out,dir:isTeacher?'Teacher → Student':'Student → Teacher',time:new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})});history=history.slice(0,30);renderHistory();setStatus(isTeacher?'teacherStatus':'studentStatus','🌟 Message translated! Tap Listen to hear it.','good');speak(out,isTeacher?'target':'english')}
+function translationErrorMessage(error){
+  if(error&&error.kind==='rate')return 'The translation service is busy right now. Please wait a moment and try again.';
+  if(error&&error.kind==='service')return 'The translation service is temporarily unavailable. Please try again shortly.';
+  if(error&&error.kind==='http')return 'The translation service could not process that message. Please try a shorter message.';
+  if(error&&error.kind==='empty')return 'No translation was returned. Try rephrasing your message.';
+  if(error&&error.kind==='timeout')return 'The translation request took too long. Please try again.';
+  if(error&&error.name==='SyntaxError')return 'The translation service returned an unreadable response. Please try again.';
+  return 'The translation service could not be reached from this browser. Your internet may still be working; please try again.';
+}
+
+async function translate(text,isTeacher){
+  text=String(text||'').trim();
+  if(!text){toast('Write or say a message first!');return}
+  const requestId=++translationRequest;
+  let out='',l=$lang(),target=isTeacher?'teacherTarget':'studentTarget';
+  const statusId=isTeacher?'teacherStatus':'studentStatus';
+  $(target).textContent='✨ Finding the right words…';
+  let exact=dictionaryLookup(isTeacher?teacherDictionary[$('language').value]:dictionary[$('language').value],text);
+  if(exact)out=exact;
+  if(!out){
+    if(text.length>4500){
+      if(requestId!==translationRequest)return;
+      $(target).textContent='Please split this message into shorter parts and try again.';
+      setStatus(statusId,'🌦️ This message is too long to translate at once.','warn');
+      return;
+    }
+    const from=isTeacher?'en':l.api,to=isTeacher?l.api:'en';
+    try{
+      out=await requestTranslation(text,from,to);
+    }catch(error){
+      if(requestId!==translationRequest)return;
+      $(target).textContent=translationErrorMessage(error);
+      setStatus(statusId,'🌦️ Translation did not complete. Your original message is still here; please try again.','warn');
+      return;
+    }
+  }
+  if(requestId!==translationRequest)return;
+  if(!out){
+    $(target).textContent='No translation was returned. Try rephrasing your message.';
+    setStatus(statusId,'🌦️ Translation did not complete. Please try again.','warn');
+    return;
+  }
+  $(target).textContent=out;
+  history.unshift({from:text,to:out,dir:isTeacher?'Teacher → Student':'Student → Teacher',time:new Date().toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})});
+  history=history.slice(0,30);renderHistory();
+  setStatus(statusId,'🌟 Message translated! Tap Listen to hear it.','good');
+  speak(out,isTeacher?'target':'english');
+}
 function renderHistory(){$('history').innerHTML=history.length?history.map(x=>`<div class="historyitem"><b>${esc(x.from)}</b><span>↳ ${esc(x.to)}</span><small class="tiny">${x.dir} · ${x.time}</small></div>`).join(''):'<p class="hint">Your translations will appear here.</p>'}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function mode(m){$('teacherPanel').classList.toggle('hidden',m!=='teacher');$('studentPanel').classList.toggle('hidden',m!=='student');$('teacherMode').classList.toggle('active',m==='teacher');$('studentMode').classList.toggle('active',m==='student');stopRecognition()}
-$('teacherMode').onclick=()=>mode('teacher');$('studentMode').onclick=()=>mode('student');$('language').onchange=()=>{refreshLanguage();loadVoices();gameRound=1;startGameRound();renderChips()};
+$('teacherMode').onclick=()=>mode('teacher');$('studentMode').onclick=()=>mode('student');$('language').onchange=()=>{refreshLanguage();loadVoices();gameRound=1;gameDeck=[];gameDeckLanguage=$('language').value;startGameRound();renderChips()};
 function refreshLanguage(){let l=$lang();$('teacherTargetLabel').textContent=l.name.toUpperCase();$('studentSourceLabel').textContent=l.name.toUpperCase()}
 $('translateTeacher').onclick=()=>translate($('teacherSource').value,true);$('translateStudent').onclick=()=>translate($('studentSource').value,false);$('speakTeacher').onclick=$('replayTeacher').onclick=()=>speak($('teacherTarget').textContent,'target');$('speakStudent').onclick=$('replayStudent').onclick=()=>speak($('studentTarget').textContent,'english');
-function startRecognition(isTeacher){let SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR){setStatus(isTeacher?'teacherStatus':'studentStatus','🎤 Voice typing is not available here. Type your message instead.','warn');toast('Try the microphone on the iPad keyboard to dictate.');return}stopRecognition();try{recognition=new SR();recognition.lang=isTeacher?'en-US':$lang().rec;recognition.continuous=false;recognition.interimResults=true;recognition.onresult=e=>{let t='';for(let i=e.resultIndex;i<e.results.length;i++)t+=e.results[i][0].transcript;(isTeacher?$('teacherSource'):$('studentSource')).value=t;if(e.results[e.results.length-1].isFinal)translate(t,isTeacher)};recognition.onerror=e=>setStatus(isTeacher?'teacherStatus':'studentStatus','Microphone: '+e.error,'warn');recognition.onend=()=>{};recognition.start();setStatus(isTeacher?'teacherStatus':'studentStatus','🎧 Listening… speak clearly!','good')}catch(e){setStatus(isTeacher?'teacherStatus':'studentStatus','Could not start voice input. You can type instead.','warn')}}
+let keyboardDictationMode=false,keyboardDictationTimer=null;
+function queueKeyboardDictationTranslation(isTeacher){
+  if(!keyboardDictationMode)return;
+  clearTimeout(keyboardDictationTimer);
+  keyboardDictationTimer=setTimeout(()=>{
+    const source=$(isTeacher?'teacherSource':'studentSource');
+    if(source.value.trim()){
+      keyboardDictationMode=false;
+      translate(source.value,isTeacher);
+    }
+  },1800);
+}
+$('teacherSource').addEventListener('input',()=>queueKeyboardDictationTranslation(true));
+$('studentSource').addEventListener('input',()=>queueKeyboardDictationTranslation(false));
+
+function startRecognition(isTeacher){
+  let SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  const source=$(isTeacher?'teacherSource':'studentSource');
+  const statusId=isTeacher?'teacherStatus':'studentStatus';
+  if(!SR){
+    keyboardDictationMode=true;
+    source.focus();
+    setStatus(statusId,'🎤 Use the iPad keyboard microphone. WordWings will translate after you finish speaking.','good');
+    toast('Tap the keyboard microphone. Translation will start when dictation pauses.');
+    return;
+  }
+  stopRecognition();
+  keyboardDictationMode=false;
+  try{
+    recognition=new SR();
+    recognition.lang=isTeacher?'en-US':$lang().rec;
+    recognition.continuous=false;
+    recognition.interimResults=true;
+    let transcript='';
+    let translated=false;
+    recognition.onresult=e=>{
+      let combined='';
+      for(let i=0;i<e.results.length;i++){
+        if(e.results[i]&&e.results[i][0])combined+=e.results[i][0].transcript;
+      }
+      transcript=combined.trim();
+      source.value=transcript;
+      const last=e.results[e.results.length-1];
+      if(last&&last.isFinal&&transcript&&!translated){
+        translated=true;
+        translate(transcript,isTeacher);
+      }
+    };
+    recognition.onerror=e=>{
+      setStatus(statusId,'Microphone: '+e.error,'warn');
+    };
+    recognition.onend=()=>{
+      if(transcript&&!translated){
+        translated=true;
+        translate(transcript,isTeacher);
+      }
+      recognition=null;
+    };
+    recognition.start();
+    setStatus(statusId,'🎧 Listening… speak clearly!','good');
+  }catch(e){
+    recognition=null;
+    keyboardDictationMode=true;
+    source.focus();
+    setStatus(statusId,'Use the keyboard microphone to dictate. WordWings will translate when you finish.','warn');
+  }
+}
 function stopRecognition(){try{recognition&&recognition.stop()}catch(e){}recognition=null}
 $('startTeacher').onclick=()=>startRecognition(true);$('startStudent').onclick=()=>startRecognition(false);$('stopSpeech').onclick=()=>{speechSynthesis.cancel();stopRecognition()};$('testMic').onclick=async()=>{try{if(!navigator.mediaDevices?.getUserMedia)throw Error('Microphone API is not available in this view.');let s=await navigator.mediaDevices.getUserMedia({audio:true});s.getTracks().forEach(t=>t.stop());$('micStatus').textContent='Microphone permission granted. Try Speak.';toast('Microphone is ready!')}catch(e){$('micStatus').textContent='Microphone unavailable here: '+e.message;toast('Use the keyboard dictation button or try the HTTPS site.')}};
+const vocabularyData=[
+  ["🎒","backpack","mochila","mochila","classroom" ],
+  ["📚","book","livro","libro","classroom" ],
+  ["📓","notebook","caderno","cuaderno","classroom" ],
+  ["✏️","pencil","lápis","lápiz","classroom" ],
+  ["🖊️","pen","caneta","bolígrafo","classroom" ],
+  ["🖍️","crayon","giz de cera","crayón","classroom" ],
+  ["📏","ruler","régua","regla","classroom" ],
+  ["✂️","scissors","tesoura","tijeras","classroom" ],
+  ["🪑","chair","cadeira","silla","classroom" ],
+  ["🪟","window","janela","ventana","classroom" ],
+  ["🚪","door","porta","puerta","classroom" ],
+  ["🧑‍🏫","teacher","professor","maestro","people" ],
+  ["🧒","student","aluno","estudiante","people" ],
+  ["👧","girl","menina","niña","people" ],
+  ["👦","boy","menino","niño","people" ],
+  ["👩","mother","mãe","madre","people" ],
+  ["👨","father","pai","padre","people" ],
+  ["👵","grandmother","avó","abuela","people" ],
+  ["👴","grandfather","avô","abuelo","people" ],
+  ["👶","baby","bebê","bebé","people" ],
+  ["🏫","school","escola","escuela","places" ],
+  ["🏠","house","casa","casa","places" ],
+  ["🏞️","park","parque","parque","places" ],
+  ["🛝","playground","parquinho","patio de juegos","places" ],
+  ["🚻","bathroom","banheiro","baño","places" ],
+  ["🍎","apple","maçã","manzana","food" ],
+  ["🍌","banana","banana","plátano","food" ],
+  ["🍞","bread","pão","pan","food" ],
+  ["🧀","cheese","queijo","queso","food" ],
+  ["🥛","milk","leite","leche","food" ],
+  ["💧","water","água","agua","food" ],
+  ["🍚","rice","arroz","arroz","food" ],
+  ["🥚","egg","ovo","huevo","food" ],
+  ["🍓","strawberry","morango","fresa","food" ],
+  ["🍊","orange","laranja","naranja","food" ],
+  ["🐶","dog","cachorro","perro","animals" ],
+  ["🐱","cat","gato","gato","animals" ],
+  ["🐦","bird","pássaro","pájaro","animals" ],
+  ["🐟","fish","peixe","pez","animals" ],
+  ["🐢","turtle","tartaruga","tortuga","animals" ],
+  ["🌳","tree","árvore","árbol","nature" ],
+  ["🌸","flower","flor","flor","nature" ],
+  ["☀️","sun","sol","sol","nature" ],
+  ["🌙","moon","lua","luna","nature" ],
+  ["⭐","star","estrela","estrella","nature" ],
+  ["⚽","ball","bola","pelota","play" ],
+  ["🚲","bicycle","bicicleta","bicicleta","play" ],
+  ["🧩","puzzle","quebra-cabeça","rompecabezas","play" ],
+  ["🎨","paint","pintura","pintura","play" ],
+  ["🎵","music","música","música","play" ],
+  ["🔴","red","vermelho","rojo","colors" ],
+  ["🔵","blue","azul","azul","colors" ],
+  ["🟡","yellow","amarelo","amarillo","colors" ],
+  ["🟢","green","verde","verde","colors" ],
+  ["⚫","black","preto","negro","colors" ],
+  ["⚪","white","branco","blanco","colors" ],
+  ["😊","happy","feliz","feliz","feelings" ],
+  ["😴","tired","cansado","cansado","feelings" ],
+  ["🤗","help","ajuda","ayuda","classroom" ],
+  ["🙏","please","por favor","por favor","classroom" ],
+  ["👏","thank you","obrigado","gracias","classroom" ]
+];
 const wordBank={
-'pt-BR':[
-{emoji:'🎒',word:'mochila',meaning:'backpack'},{emoji:'📚',word:'livro',meaning:'book'},{emoji:'✏️',word:'lápis',meaning:'pencil'},{emoji:'🪑',word:'cadeira',meaning:'chair'},{emoji:'🪟',word:'janela',meaning:'window'},{emoji:'💧',word:'água',meaning:'water'},{emoji:'🍎',word:'maçã',meaning:'apple'},{emoji:'🐱',word:'gato',meaning:'cat'},{emoji:'🏫',word:'escola',meaning:'school'},{emoji:'👩‍🏫',word:'professora',meaning:'teacher'},{emoji:'🏠',word:'casa',meaning:'house'},{emoji:'⚽',word:'bola',meaning:'ball'}],
-'es-ES':[
-{emoji:'🎒',word:'mochila',meaning:'backpack'},{emoji:'📚',word:'libro',meaning:'book'},{emoji:'✏️',word:'lápiz',meaning:'pencil'},{emoji:'🪑',word:'silla',meaning:'chair'},{emoji:'🪟',word:'ventana',meaning:'window'},{emoji:'💧',word:'agua',meaning:'water'},{emoji:'🍎',word:'manzana',meaning:'apple'},{emoji:'🐱',word:'gato',meaning:'cat'},{emoji:'🏫',word:'escuela',meaning:'school'},{emoji:'👩‍🏫',word:'profesora',meaning:'teacher'},{emoji:'🏠',word:'casa',meaning:'house'},{emoji:'⚽',word:'pelota',meaning:'ball'}]};
-let gameType='picture',gameRound=1,gameItem=null,gameOptions=[],gameSolved=false,letterTiles=[],pickedLetters=[];
+'pt-BR':vocabularyData.map(([emoji,meaning,word,spanish,category])=>({emoji,meaning,word,category})),
+'es-ES':vocabularyData.map(([emoji,meaning,portuguese,word,category])=>({emoji,meaning,word,category}))
+};
+let gameType='picture',gameRound=1,gameItem=null,gameOptions=[],gameSolved=false,letterTiles=[],pickedLetters=[],gameDeck=[],gameDeckLanguage='';
 let gameStats={correct:Number(storage.get('ww_game_correct','0')||0),stars:Number(storage.get('ww_game_stars','0')||0)};
 function setGameFeedback(msg,kind=''){const e=$('gameFeedback');e.textContent=msg;e.className='game-feedback '+kind}
 function shuffled(arr){let a=arr.slice();for(let i=a.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function gamePool(){return wordBank[$('language').value]}
+function drawGameItem(){const lang=$('language').value;if(lang!==gameDeckLanguage){gameDeck=[];gameDeckLanguage=lang;}if(!gameDeck.length)gameDeck=shuffled(gamePool());return gameDeck.pop();}
 function updateGameStats(){$('gameStars').textContent=gameStats.stars;$('gameCorrect').textContent=gameStats.correct;$('starCount').textContent=stars;storage.set('ww_game_stars',String(gameStats.stars));storage.set('ww_game_correct',String(gameStats.correct));storage.set('ww_stars',String(stars))}
 function awardGamePoint(){if(gameSolved)return;gameSolved=true;gameStats.correct++;gameStats.stars++;stars++;updateGameStats();setGameFeedback('🌟 Fantastic! That is correct. You earned a star!','good');$('nextGameRound').focus();}
-function startGameRound(){gameSolved=false;let pool=gamePool();gameItem=pool[Math.floor(Math.random()*pool.length)];gameOptions=shuffled([gameItem,...shuffled(pool.filter(x=>x!==gameItem)).slice(0,3)]);$('gameProgress').textContent='Round '+gameRound;
+function startGameRound(){gameSolved=false;let pool=gamePool();gameItem=drawGameItem();gameOptions=shuffled([gameItem,...shuffled(pool.filter(x=>x!==gameItem)).slice(0,3)]);$('gameProgress').textContent='Round '+gameRound;
 $('picturePrompt').classList.toggle('hidden',gameType!=='picture');$('listenPrompt').classList.toggle('hidden',gameType!=='listen');$('builderPrompt').classList.toggle('hidden',gameType!=='builder');$('gameChoices').classList.toggle('hidden',gameType==='builder');
 $('gameInstructions').textContent=gameType==='picture'?'Which word matches this picture?':gameType==='listen'?'Listen to the word. Which picture matches?':'Build the word that means…';
 $('pictureEmoji').textContent=gameItem.emoji;$('pictureClue').textContent=gameItem.meaning;$('builderClue').textContent=gameItem.meaning;
@@ -91,7 +313,7 @@ function renderLetterBuilder(){let answer=$('letterAnswer'),bank=$('letterBank')
 $('undoLetter').onclick=()=>{if(!gameSolved&&pickedLetters.length){pickedLetters.pop();renderLetterBuilder();setGameFeedback('No problem. Try another letter!')}};$('clearLetters').onclick=()=>{if(!gameSolved){pickedLetters=[];renderLetterBuilder();setGameFeedback('Fresh start! You can do it.')}};
 $('playGameWord').onclick=()=>{if(gameItem)speak(gameItem.word,'target')};$('nextGameRound').onclick=()=>{gameRound++;startGameRound()};document.querySelectorAll('.game-tab').forEach(b=>b.onclick=()=>{gameType=b.dataset.game;document.querySelectorAll('.game-tab').forEach(x=>x.classList.toggle('active',x===b));gameRound=1;startGameRound()});
 $('starCount').textContent=stars;updateGameStats();startGameRound();
-function renderChips(){let list=[...phrases[$('language').value],...custom.filter(x=>x.lang===$('language').value).map(x=>x.text)];$('phraseChips').innerHTML='';list.forEach(t=>{let b=document.createElement('button');b.className='chip';b.textContent=t;b.onclick=()=>{if(!$('studentPanel').classList.contains('hidden')){$('studentSource').value=t;translate(t,false)}else{$('teacherSource').value=t;translate(t,true)}};$('phraseChips').appendChild(b)})}
+function renderChips(){let list=[...phrases[$('language').value],...custom.filter(x=>x.lang===$('language').value).map(x=>x.text)];$('phraseChips').innerHTML='';list.forEach(t=>{let b=document.createElement('button');b.className='chip';b.type='button';b.textContent='🔊 '+t;b.setAttribute('aria-label','Play phrase: '+t);b.onclick=()=>{const meaning=dictionaryLookup(dictionary[$('language').value],t)||'Practice phrase';if(!$('studentPanel').classList.contains('hidden')){$('studentSource').value=t;$('studentTarget').textContent=meaning;}else{$('teacherTarget').textContent=t;$('teacherSource').value=meaning;}setStatus(!$('studentPanel').classList.contains('hidden')?'studentStatus':'teacherStatus','🔊 Playing this classroom phrase.','good');speak(t,'target');};$('phraseChips').appendChild(b)})}
 $('addPhraseToggle').onclick=()=>$('addPhraseArea').classList.toggle('hidden');$('savePhrase').onclick=()=>{let t=$('customPhrase').value.trim();if(!t)return;custom.push({lang:$('language').value,text:t});try{storage.set('ww_custom_phrases',JSON.stringify(custom))}catch(e){}$('customPhrase').value='';renderChips();toast('Your phrase is ready!')};try{custom=JSON.parse(storage.get('ww_custom_phrases','[]'))}catch(e){}$('clearHistory').onclick=()=>{history=[];renderHistory()};
 refreshLanguage();renderChips();renderHistory();
 })();
