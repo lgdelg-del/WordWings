@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WordWings — LibreTranslate API Test</title>
+<style>
+:root{font-family:system-ui,-apple-system,Segoe UI,sans-serif;color:#243044;background:#f4f7fb}
+body{margin:0;padding:20px;max-width:850px;margin-inline:auto}
+main{background:white;border-radius:18px;padding:22px;box-shadow:0 5px 24px #24304412}
+h1{margin-top:0;color:#263d66}p{line-height:1.5}.note{background:#fff8e8;border-left:4px solid #e2a83b;padding:12px;border-radius:8px}
+button{background:#315da8;color:white;border:0;border-radius:10px;padding:12px 18px;font-size:16px;font-weight:650}
+button:disabled{opacity:.5}.server{border:1px solid #dce3ee;border-radius:12px;padding:15px;margin:15px 0}
+.server h2{font-size:18px;margin:0 0 6px}.muted{color:#65738a;font-size:13px}
+.result{padding:10px;border-radius:8px;background:#f2f5f9;margin:8px 0;overflow-wrap:anywhere}
+.good{border-left:4px solid #21834a}.bad{border-left:4px solid #c34c4c}
+.status{font-weight:700}.footer{font-size:13px;color:#65738a}
+</style>
+</head>
+<body>
+<main>
+<h1>🦉 WordWings — LibreTranslate API Test</h1>
+<p>This separate page checks whether public LibreTranslate servers accept browser JavaScript requests. It does not change WordWings or save your messages.</p>
+<div class="note"><b>Development test only:</b> These are community-operated servers. They may be busy, unavailable, rate-limited, or change their policies. Do not enter private or sensitive information.</div>
+<div class="server">
+<h2>Server 1: translate.cutie.dating</h2>
+<div class="muted">Listed by LibreTranslate as not requiring an API key.</div>
+<button onclick="runServer(0)" id="b0">Test this server</button>
+<div id="r0"></div>
+</div>
+<div class="server">
+<h2>Server 2: translate.fedilab.app</h2>
+<div class="muted">Listed by LibreTranslate as not requiring an API key.</div>
+<button onclick="runServer(1)" id="b1">Test this server</button>
+<div id="r1"></div>
+</div>
+<button onclick="runAll()" id="all">Test both servers</button>
+<div id="summary" aria-live="polite"></div>
+<p class="footer">Test sentences: Good morning / Bom dia / Buenos días / Como você está? / ¿Cómo estás? The page sends only these sample phrases to the selected server. Requests run one at a time.</p>
+</main>
+<script>
+const servers=[
+ {name:"translate.cutie.dating",url:"https://translate.cutie.dating/translate"},
+ {name:"translate.fedilab.app",url:"https://translate.fedilab.app/translate"}
+];
+const tests=[
+ {source:"en",target:"pt",q:"Good morning",label:"English → Portuguese"},
+ {source:"en",target:"es",q:"Good morning",label:"English → Spanish"},
+ {source:"pt",target:"en",q:"Como você está?",label:"Portuguese → English"},
+ {source:"es",target:"en",q:"¿Cómo estás?",label:"Spanish → English"}
+];
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+async function runServer(i){
+ const b=document.getElementById("b"+i), box=document.getElementById("r"+i);
+ b.disabled=true;box.innerHTML="<p>Testing… please wait.</p>";
+ let good=0, rows=[];
+ for(const t of tests){
+  const start=performance.now();
+  try{
+   const controller=new AbortController(), timer=setTimeout(()=>controller.abort(),18000);
+   const response=await fetch(servers[i].url,{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},body:JSON.stringify({q:t.q,source:t.source,target:t.target,format:"text"}),signal:controller.signal});
+   clearTimeout(timer);
+   const raw=await response.text();
+   if(!response.ok) throw new Error("HTTP "+response.status+" — "+raw.slice(0,180));
+   let data;try{data=JSON.parse(raw)}catch{throw new Error("The server returned a non-JSON response: "+raw.slice(0,120))}
+   if(!data.translatedText) throw new Error("No translatedText field in response.");
+   good++;
+   rows.push(`<div class="result good"><span class="status">SUCCESS</span> — ${esc(t.label)}<br><b>${esc(t.q)}</b> → ${esc(data.translatedText)}<br><span class="muted">${Math.round(performance.now()-start)} ms</span></div>`);
+  }catch(e){
+   let msg=e.name==="AbortError"?"Request timed out after 18 seconds.":e.message;
+   if(msg==="Failed to fetch"||msg.includes("Load failed"))msg="Browser could not complete the request. Possible CORS restriction, server/network failure, or blocked request.";
+   rows.push(`<div class="result bad"><span class="status">FAILED</span> — ${esc(t.label)}<br>${esc(msg)}</div>`);
+  }
+  box.innerHTML=rows.join("");
+  await sleep(350);
+ }
+ box.insertAdjacentHTML("afterbegin",`<p><b>${good}/4 tests succeeded</b> on ${esc(servers[i].name)}.</p>`);
+ b.disabled=false;
+ document.getElementById("summary").innerHTML=`<p><b>Latest result:</b> ${esc(servers[i].name)} — ${good}/4 successful.</p>`;
+}
+async function runAll(){
+ const all=document.getElementById("all");all.disabled=true;
+ await runServer(0);await runServer(1);
+ all.disabled=false;
+}
+</script>
+</body>
+</html>
