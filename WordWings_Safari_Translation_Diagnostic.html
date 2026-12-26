@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WordWings Safari Translation Diagnostic</title>
+<style>
+:root{--ink:#20204a;--purple:#5b4bdb;--paper:#fffdf8;--line:#e6e1ff;--soft:#f2f0ff}
+*{box-sizing:border-box}body{margin:0;padding:16px;background:linear-gradient(150deg,#f7f3ff,#effaff 55%,#fff8e8);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif}
+main{max-width:760px;margin:auto}.panel{background:var(--paper);border:2px solid white;border-radius:22px;padding:18px;margin:14px 0;box-shadow:0 10px 28px #3b2b8a18}
+h1{margin:0;color:var(--purple);font-size:clamp(25px,5vw,34px)}p{line-height:1.5}.field{margin:12px 0}.field label{display:block;font-weight:800;margin-bottom:6px}.field input,.field select{width:100%;padding:12px;border:2px solid var(--line);border-radius:12px;font:inherit;background:white}
+button{border:0;border-radius:14px;padding:13px 15px;margin:5px 5px 5px 0;background:var(--purple);color:white;font:inherit;font-weight:800;min-height:46px}button.secondary{background:#eae7ff;color:#403879}
+.result{white-space:pre-wrap;overflow-wrap:anywhere;background:#f4f2ff;border-radius:14px;padding:13px;min-height:76px;margin-top:10px;font-family:ui-monospace,monospace;font-size:13px}
+.good{border-left:5px solid #20a477}.bad{border-left:5px solid #d18a00}.small{font-size:13px;color:#68628d}
+</style>
+</head>
+<body><main>
+<header class="panel">
+<h1>🪽 WordWings Safari Test</h1>
+<p>This temporary page compares the original v4 translation request with the request used by the current GitHub version (v6.3). It does not change your WordWings application.</p>
+<p><b>Important:</b> Open this page through your GitHub Pages website, not as a local file. That lets Safari make the test request from the same secure website context as WordWings.</p>
+</header>
+<section class="panel">
+<div class="field"><label for="phrase">Text to translate</label><input id="phrase" value="Good morning"></div>
+<div class="field"><label for="language">Translate into</label><select id="language"><option value="pt">Brazilian Portuguese</option><option value="es">Spanish</option></select></div>
+<button id="v4">Test original v4 request</button>
+<button id="current" class="secondary">Test current v6.3 request</button>
+<button id="both" class="secondary">Run both tests</button>
+<p class="small">Use the same phrase and language for both tests. Please send us the complete results shown below.</p>
+<div id="v4result" class="result">Original v4 result will appear here.</div>
+<div id="currentresult" class="result">Current v6.3 result will appear here.</div>
+</section>
+<section class="panel">
+<b>What to report</b>
+<p>Tell us whether each test says SUCCESS or FAILED. If it fails, include the error name, message, and HTTP status shown. Do not share anything private; the default phrase is sufficient.</p>
+<p class="small">The test only sends the text you enter to Google's public translation endpoint, just as WordWings does. No account, password, or microphone access is used.</p>
+</section>
+</main>
+<script>
+(() => {
+const $ = id => document.getElementById(id);
+function makeUrl(text,to){
+ return 'https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl='+encodeURIComponent(to)+'&dt=t&q='+encodeURIComponent(text);
+}
+function parseTranslation(data){
+ return Array.isArray(data)&&Array.isArray(data[0])
+  ?data[0].map(part=>part&&typeof part[0]==='string'?part[0]:'').join('').trim()
+  :'';
+}
+function show(id,text,ok){
+ const el=$(id);el.textContent=text;el.className='result '+(ok?'good':'bad');
+}
+async function testV4(){
+ const text=$('phrase').value.trim(),to=$('language').value;
+ if(!text){show('v4result','FAILED\nPlease enter text to translate.',false);return}
+ const started=performance.now();show('v4result','Testing original v4 request…',true);
+ try{
+  const response=await fetch(makeUrl(text,to));
+  const elapsed=Math.round(performance.now()-started);
+  if(!response.ok)throw Object.assign(new Error('HTTP '+response.status),{status:response.status});
+  const data=await response.json(),translation=parseTranslation(data);
+  if(!translation)throw new Error('Response JSON did not contain a translation.');
+  show('v4result','SUCCESS\nTranslation: '+translation+'\nHTTP status: '+response.status+'\nTime: '+elapsed+' ms\nRequest style: fetch(url) with default options',true);
+ }catch(error){
+  show('v4result','FAILED\nError name: '+(error.name||'Unknown')+'\nMessage: '+(error.message||String(error))+'\nHTTP status: '+(error.status||'Not available')+'\nTime: '+Math.round(performance.now()-started)+' ms\nRequest style: fetch(url) with default options',false);
+ }
+}
+async function testCurrent(){
+ const text=$('phrase').value.trim(),to=$('language').value;
+ if(!text){show('currentresult','FAILED\nPlease enter text to translate.',false);return}
+ const url=makeUrl(text,to),started=performance.now();let lastError=null;
+ show('currentresult','Testing current v6.3 request…',true);
+ for(let attempt=0;attempt<2;attempt++){
+  const controller=typeof AbortController!=='undefined'?new AbortController():null;
+  let timeout=null;
+  try{
+   if(controller)timeout=setTimeout(()=>controller.abort(),15000);
+   const response=await fetch(url,{method:'GET',cache:'no-store',headers:{'Accept':'application/json'},...(controller?{signal:controller.signal}:{})});
+   if(!response.ok){
+    const err=new Error('HTTP_'+response.status);
+    err.kind=response.status===429?'rate':(response.status>=500?'service':'http');
+    err.status=response.status;throw err;
+   }
+   const data=await response.json(),translation=parseTranslation(data);
+   if(!translation){const err=new Error('EMPTY_TRANSLATION');err.kind='empty';throw err;}
+   show('currentresult','SUCCESS\nTranslation: '+translation+'\nHTTP status: '+response.status+'\nTime: '+Math.round(performance.now()-started)+' ms\nAttempts: '+(attempt+1)+'\nRequest style: GET, cache=no-store, Accept=application/json, 15-second timeout',true);
+   return;
+  }catch(error){
+   lastError=error;
+   const retryable=error.name==='AbortError'||error.kind==='rate'||error.kind==='service'||(!error.kind&&(error instanceof TypeError||error.name==='TypeError'));
+   if(attempt===0&&retryable){await new Promise(resolve=>setTimeout(resolve,500));continue;}
+   break;
+  }finally{if(timeout!==null)clearTimeout(timeout);}
+ }
+ show('currentresult','FAILED\nError name: '+(lastError?.name||'Unknown')+'\nMessage: '+(lastError?.message||String(lastError))+'\nError kind: '+(lastError?.kind||'Not classified')+'\nHTTP status: '+(lastError?.status||'Not available')+'\nTime: '+Math.round(performance.now()-started)+' ms\nAttempts: up to 2\nRequest style: current v6.3 options',false);
+}
+$('v4').onclick=testV4;$('current').onclick=testCurrent;$('both').onclick=async()=>{await testV4();await testCurrent();};
+})();
+</script></body></html>
