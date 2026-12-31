@@ -1,9 +1,9 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#5b4bdb"><title>WordWings v6.3 — Classroom Language Adventure</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#5b4bdb"><title>WordWings v6.4 — Classroom Language Adventure</title>
 <style>
-:root{--ink:#20204a;--purple:#5b4bdb;--violet:#806cf2;--pink:#ff6fae;--yellow:#ffd45c;--mint:#64d9bd;--sky:#6ec9ff;--paper:#fffdf8;--soft:#f2f0ff;--line:#e6e1ff;--shadow:0 10px 28px #3b2b8a18}*{box-sizing:border-box}body{margin:0;background:linear-gradient(150deg,#f7f3ff 0%,#effaff 48%,#fff8e8 100%);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,-apple-system,sans-serif;min-height:100vh}button,select,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:17px;padding:13px 17px;font-weight:850;min-height:48px;box-shadow:0 4px 0 #28205a18;transition:transform .12s}button:active{transform:translateY(2px);box-shadow:0 2px 0 #28205a18}button:disabled{opacity:.5;cursor:not-allowed}.app{max-width:1040px;margin:auto;padding:14px 16px 40px}header{display:flex;align-items:center;gap:13px;padding:14px 8px 18px}.brandmark{width:64px;height:64px;flex:0 0 64px;border-radius:22px;background:linear-gradient(145deg,var(--purple),var(--pink));display:grid;place-items:center;color:white;font-size:34px;box-shadow:var(--shadow)}h1{font-size:clamp(25px,5vw,36px);line-height:1;margin:0;letter-spacing:-1px}header p{margin:6px 0 0;color:#69658f;font-weight:650}.starpill{margin-left:auto;background:#fff;border:2px solid var(--line);border-radius:30px;padding:9px 13px;font-weight:900;white-space:nowrap}.hero{background:linear-gradient(115deg,#5b4bdb,#806cf2 58%,#a18bff);border-radius:28px;color:#fff;padding:22px;display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;box-shadow:var(--shadow);overflow:hidden;position:relative}.hero h2{font-size:clamp(23px,4vw,32px);margin:0 0 7px}.hero p{margin:0;max-width:590px;color:#f1efff;font-weight:650;line-height:1.45}.mascot{font-size:76px;filter:drop-shadow(0 8px 4px #32208055);transform:rotate(7deg);padding:0 15px}.controls,.card{background:var(--paper);border:2px solid #fff;border-radius:24px;padding:18px;margin-top:15px;box-shadow:var(--shadow)}.topgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:13px;font-weight:900;color:#706a9b;margin-bottom:6px}.field select,.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px;background:#fff;color:var(--ink);outline:none}.field select:focus,.field input:focus,.field textarea:focus{border-color:var(--violet)}.modebar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.modebtn{background:#f0edff;color:#5044a8;font-size:17px}.modebtn.active{background:var(--yellow);color:#493500;box-shadow:0 4px 0 #d3a62c}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.cardhead h3{margin:0;font-size:21px}.tag{border-radius:30px;background:#e8fbf5;color:#14785f;padding:7px 11px;font-size:12px;font-weight:900}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.speechbox{background:#f7f5ff;border:2px dashed #d9d2ff;border-radius:20px;padding:15px;min-height:142px}.speechbox.output{background:#effcf8;border-color:#c4f1e4}.speechbox label{display:block;font-size:13px;font-weight:900;color:#77709e;margin-bottom:8px}.speechbox textarea{width:100%;min-height:86px;resize:vertical;border:0;background:transparent;outline:none;color:var(--ink);font-size:21px;line-height:1.35;font-weight:700}.speechbox .translated{font-size:clamp(22px,4vw,30px);font-weight:900;line-height:1.3;min-height:86px;white-space:pre-wrap;overflow-wrap:anywhere}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.primary{background:var(--purple);color:#fff}.pink{background:var(--pink);color:#fff}.mint{background:var(--mint);color:#114f48}.yellow{background:var(--yellow);color:#553e00}.pale{background:#eeebff;color:#4d42a0}.listen{font-size:17px;padding:15px 19px}.hint{font-size:13px;color:#77739b;line-height:1.45;margin:10px 2px 0}.status{display:inline-flex;gap:7px;align-items:center;border-radius:30px;padding:8px 12px;background:#f1efff;color:#5a5195;font-weight:800;font-size:12px;margin-top:10px}.status.good{background:#e6fbf3;color:#14775d}.status.warn{background:#fff3d7;color:#7d5800}.practice{background:linear-gradient(120deg,#fff4d6,#fff0f7);border-color:#fff}.practiceword{text-align:center;background:#fff;border:2px solid #ffe0a0;border-radius:20px;padding:16px}.practiceword strong{display:block;font-size:clamp(34px,7vw,48px);color:#5b4bdb}.practiceword span{font-weight:750;color:#77709b}.phrasechips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#eaf7ff;color:#215b83;border:2px solid #d5efff;padding:10px 13px;border-radius:30px;box-shadow:none}.chip:active{transform:scale(.98)}.historyitem{border-top:1px solid #eeeafc;padding:11px 2px}.historyitem b{display:block}.historyitem span{display:block;color:#655f8e;margin-top:3px}.hidden{display:none!important}.parentdetails{margin-top:15px}.parentdetails summary{font-weight:900;color:#625b92;cursor:pointer;padding:6px}.parentdetails .card{box-shadow:none;background:#f8f7ff}.footer{text-align:center;color:#8580a7;font-size:12px;padding:18px 5px}.tiny{font-size:12px;color:#77739b}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#28204f;color:#fff;padding:12px 17px;border-radius:14px;box-shadow:var(--shadow);z-index:5;max-width:90%;text-align:center}.spark{color:#f6b700}@media(max-width:650px){.app{padding:9px 10px 28px}header{padding:10px 4px 14px}.brandmark{width:54px;height:54px;flex-basis:54px;font-size:29px;border-radius:18px}.starpill{font-size:12px;padding:7px 9px}.hero{padding:18px;border-radius:23px}.mascot{font-size:55px;padding:0}.topgrid,.two{grid-template-columns:1fr}.controls,.card{padding:15px;border-radius:21px}.speechbox{min-height:130px}.actions button{flex:1}.modebtn{font-size:15px}}
+:root{--ink:#20204a;--purple:#5b4bdb;--violet:#806cf2;--pink:#ff6fae;--yellow:#ffd45c;--mint:#64d9bd;--sky:#6ec9ff;--paper:#fffdf8;--soft:#f2f0ff;--line:#e6e1ff;--shadow:0 10px 28px #3b2b8a18}*{box-sizing:border-box}body{margin:0;background:linear-gradient(150deg,#f7f3ff 0%,#effaff 48%,#fff8e8 100%);color:var(--ink);font-family:ui-rounded,"Trebuchet MS",system-ui,-apple-system,sans-serif;min-height:100vh}button,select,input,textarea{font:inherit}button{cursor:pointer;border:0;border-radius:17px;padding:13px 17px;font-weight:850;min-height:48px;box-shadow:0 4px 0 #28205a18;transition:transform .12s}button:active{transform:translateY(2px);box-shadow:0 2px 0 #28205a18}button:disabled{opacity:.5;cursor:not-allowed}.app{max-width:1040px;margin:auto;padding:14px 16px 40px}header{display:flex;align-items:center;gap:13px;padding:14px 8px 18px}.brandmark{width:64px;height:64px;flex:0 0 64px;border-radius:22px;background:linear-gradient(145deg,var(--purple),var(--pink));display:grid;place-items:center;color:white;font-size:34px;box-shadow:var(--shadow)}h1{font-size:clamp(25px,5vw,36px);line-height:1;margin:0;letter-spacing:-1px}header p{margin:6px 0 0;color:#69658f;font-weight:650}.starpill{margin-left:auto;background:#fff;border:2px solid var(--line);border-radius:30px;padding:9px 13px;font-weight:900;white-space:nowrap}.hero{background:linear-gradient(115deg,#5b4bdb,#806cf2 58%,#a18bff);border-radius:28px;color:#fff;padding:22px;display:grid;grid-template-columns:1fr auto;gap:15px;align-items:center;box-shadow:var(--shadow);overflow:hidden;position:relative}.hero h2{font-size:clamp(23px,4vw,32px);margin:0 0 7px}.hero p{margin:0;max-width:590px;color:#f1efff;font-weight:650;line-height:1.45}.mascot{font-size:76px;filter:drop-shadow(0 8px 4px #32208055);transform:rotate(7deg);padding:0 15px}.controls,.card{background:var(--paper);border:2px solid #fff;border-radius:24px;padding:18px;margin-top:15px;box-shadow:var(--shadow)}.topgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:13px;font-weight:900;color:#706a9b;margin-bottom:6px}.field select,.field input,.field textarea{width:100%;border:2px solid var(--line);border-radius:14px;padding:12px;background:#fff;color:var(--ink);outline:none}.field select:focus,.field input:focus,.field textarea:focus{border-color:var(--violet)}.modebar{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.modebtn{background:#f0edff;color:#5044a8;font-size:17px}.modebtn.active{background:var(--yellow);color:#493500;box-shadow:0 4px 0 #d3a62c}.cardhead{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:13px}.cardhead h3{margin:0;font-size:21px}.tag{border-radius:30px;background:#e8fbf5;color:#14785f;padding:7px 11px;font-size:12px;font-weight:900}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.speechbox{background:#f7f5ff;border:2px dashed #d9d2ff;border-radius:20px;padding:15px;min-height:142px}.speechbox.output{background:#effcf8;border-color:#c4f1e4}.speechbox label{display:block;font-size:13px;font-weight:900;color:#77709e;margin-bottom:8px}.speechbox textarea{width:100%;min-height:86px;resize:vertical;border:0;background:transparent;outline:none;color:var(--ink);font-size:21px;line-height:1.35;font-weight:700}.speechbox .translated{font-size:clamp(22px,4vw,30px);font-weight:900;line-height:1.3;min-height:86px;white-space:pre-wrap;overflow-wrap:anywhere}.actions{display:flex;gap:9px;flex-wrap:wrap;margin-top:12px}.primary{background:var(--purple);color:#fff}.pink{background:var(--pink);color:#fff}.mint{background:var(--mint);color:#114f48}.yellow{background:var(--yellow);color:#553e00}.pale{background:#eeebff;color:#4d42a0}.listen{font-size:17px;padding:15px 19px}.hint{font-size:13px;color:#77739b;line-height:1.45;margin:10px 2px 0}.status{display:inline-flex;gap:7px;align-items:center;border-radius:30px;padding:8px 12px;background:#f1efff;color:#5a5195;font-weight:800;font-size:12px;margin-top:10px}.status.good{background:#e6fbf3;color:#14775d}.status.warn{background:#fff3d7;color:#7d5800}.practice{background:linear-gradient(120deg,#fff4d6,#fff0f7);border-color:#fff}.practiceword{text-align:center;background:#fff;border:2px solid #ffe0a0;border-radius:20px;padding:16px}.practiceword strong{display:block;font-size:clamp(34px,7vw,48px);color:#5b4bdb}.practiceword span{font-weight:750;color:#77709b}.phrasechips{display:flex;gap:8px;flex-wrap:wrap}.chip{background:#eaf7ff;color:#215b83;border:2px solid #d5efff;padding:10px 13px;border-radius:30px;box-shadow:none}.chip:active{transform:scale(.98)}.historyitem{border-top:1px solid #eeeafc;padding:11px 2px}.historyitem b{display:block}.historyitem span{display:block;color:#655f8e;margin-top:3px}.hidden{display:none!important}.parentdetails{margin-top:15px}.parentdetails summary{font-weight:900;color:#625b92;cursor:pointer;padding:6px}.parentdetails .card{box-shadow:none;background:#f8f7ff}.local-models{margin-top:14px;padding-top:12px;border-top:2px solid var(--line)}.local-models-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}.model-card{background:#fff;border:2px solid var(--line);border-radius:16px;padding:12px}.model-card h5{margin:0 0 4px;font-size:14px;color:var(--ink)}.model-repo{font-size:11px;color:#69658f;word-break:break-all;font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}.model-meter{height:7px;background:#ece8ff;border-radius:999px;overflow:hidden;margin:8px 0 5px}.model-meter>span{display:block;height:100%;width:0%;background:var(--purple);transition:width .2s ease}@media(max-width:650px){.local-models-grid{grid-template-columns:1fr}}.footer{text-align:center;color:#8580a7;font-size:12px;padding:18px 5px}.tiny{font-size:12px;color:#77739b}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#28204f;color:#fff;padding:12px 17px;border-radius:14px;box-shadow:var(--shadow);z-index:5;max-width:90%;text-align:center}.spark{color:#f6b700}@media(max-width:650px){.app{padding:9px 10px 28px}header{padding:10px 4px 14px}.brandmark{width:54px;height:54px;flex-basis:54px;font-size:29px;border-radius:18px}.starpill{font-size:12px;padding:7px 9px}.hero{padding:18px;border-radius:23px}.mascot{font-size:55px;padding:0}.topgrid,.two{grid-template-columns:1fr}.controls,.card{padding:15px;border-radius:21px}.speechbox{min-height:130px}.actions button{flex:1}.modebtn{font-size:15px}}
 
 .gamehub{background:linear-gradient(145deg,#fffdf8,#f7f4ff 55%,#effcff);border-color:#fff}.game-tabs{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:14px 0}.game-tab{background:#eeebff;color:#5146a5;padding:12px 8px;font-size:14px;line-height:1.25}.game-tab.active{background:var(--yellow);color:#493500;box-shadow:0 4px 0 #d3a62c}.game-stage{background:#fff;border:2px solid #e8e2ff;border-radius:22px;padding:16px}.game-instructions{text-align:center;font-size:clamp(18px,3vw,23px);font-weight:950;margin:2px 0 14px}.picture-prompt{display:flex;align-items:center;justify-content:center;gap:14px;min-height:130px;background:linear-gradient(120deg,#fff3d8,#f1efff);border-radius:19px;margin-bottom:14px;padding:15px}.picture-prompt span{font-size:68px}.picture-prompt strong{font-size:clamp(21px,4vw,29px);color:var(--purple)}.game-choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px}.game-choice{background:#f2f0ff;color:#403879;border:2px solid #e3defe;min-height:76px;font-size:19px;display:flex;align-items:center;justify-content:center;gap:9px}.game-choice .choice-emoji{font-size:30px}.game-choice.correct{background:#e5fbf1;border-color:#74d9b5;color:#11694f}.game-choice.tryagain{background:#fff4dc;border-color:#ffd45c}.listen-prompt{display:flex;align-items:center;justify-content:center;gap:14px;min-height:130px;background:#effcf8;border-radius:19px;margin-bottom:14px;font-weight:800;text-align:center;padding:14px}.listen-big{background:var(--mint);font-size:35px;width:76px;height:76px;border-radius:24px;padding:8px;flex:0 0 76px}.builder-prompt{background:#f7f5ff;border-radius:19px;padding:15px;text-align:center}.builder-prompt>strong{display:block;font-size:25px;color:var(--purple);margin:5px 0 12px}.letter-answer{min-height:55px;background:white;border:2px dashed #cfc7ff;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:5px;padding:7px;flex-wrap:wrap;font-size:25px;font-weight:950;letter-spacing:2px}.letter-tile{background:#fff0c5;color:#594100;border:2px solid #ffdf80;min-width:42px;min-height:45px;padding:7px 10px;font-size:21px}.letter-bank{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;margin-top:13px}.letter-bank button:disabled{opacity:.28}.centered{justify-content:center}.game-feedback{min-height:43px;margin-top:12px;text-align:center;font-weight:900;color:#625b92;padding:9px;border-radius:13px;background:#f8f7ff}.game-feedback.good{background:#e5fbf1;color:#11694f}.game-feedback.try{background:#fff4dc;color:#795500}.game-bottom{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}.game-progress{font-size:13px;font-weight:850;color:#77709b}.game-stats{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:12px;font-weight:850;color:#5c548e}.game-stats b{color:var(--purple)}@media(max-width:650px){.game-tabs{grid-template-columns:1fr}.game-tab{min-height:44px}.game-stage{padding:12px}.game-choices{gap:8px}.game-choice{font-size:17px;min-height:68px;padding:9px}.picture-prompt{min-height:112px}.picture-prompt span{font-size:57px}.game-bottom button{flex:1}}
 </style></head>
@@ -26,8 +26,8 @@
 <p class="hint">No worries if you need another try. Every round is a chance to learn! Your stars and progress are saved on this device when browser storage is available.</p></section>
 <section class="card"><div class="cardhead"><h3>🧩 Try a classroom phrase</h3><span class="tag">Tap to try</span></div><div class="phrasechips" id="phraseChips"></div><div class="actions"><button id="addPhraseToggle" class="pale">＋ Add my own phrase</button></div><div id="addPhraseArea" class="hidden" style="margin-top:12px"><div class="field"><label for="customPhrase">Your phrase</label><input id="customPhrase" placeholder="Write a phrase to practice"></div><div class="actions"><button id="savePhrase" class="mint">Save phrase</button></div></div></section>
 <section class="card"><div class="cardhead"><h3>📚 Our conversation</h3><button id="clearHistory" class="pale">Clear</button></div><div id="history"><p class="hint">Your translations will appear here.</p></div></section>
-<details class="parentdetails"><summary>🔧 Teacher & family settings</summary><section class="card"><p class="hint">These details are for setup and testing. Students can use the big Speak and Translate buttons above.</p><div class="field"><label for="voice">Student voice · Portuguese / Spanish</label><select id="voice"></select><div class="actions"><button id="previewTargetVoice" class="pale">🔊 Preview student voice</button></div></div><div class="field" style="margin-top:10px"><label for="studentVoice">Teacher English voice</label><select id="studentVoice"></select><div class="actions"><button id="previewEnglishVoice" class="pale">🔊 Preview English voice</button></div></div><p class="hint" id="voiceHint" aria-live="polite">Looking for the clearest voices available on this device…</p><div class="actions"><button id="testMic" class="pale">Test microphone</button><button id="stopSpeech" class="pale">Stop voice</button></div><div class="status" id="micStatus">Microphone status has not been checked.</div><p class="hint">On iPad, speech-to-text support depends on the browser and iPadOS version. If the microphone button is unavailable, type a message and tap Translate. Voice playback uses voices available on the device. Preview the options in Teacher & family settings; some devices provide more natural voices than others.</p></section></details>
-<div class="footer">WordWings v6.3 • A kinder, more connected classroom 💜</div></div><div id="toast" class="toast hidden" role="status"></div>
+<details class="parentdetails"><summary>🔧 Teacher & family settings</summary><section class="card"><p class="hint">These details are for setup and testing. Students can use the big Speak and Translate buttons above.</p><div class="field"><label for="voice">Student voice · Portuguese / Spanish</label><select id="voice"></select><div class="actions"><button id="previewTargetVoice" class="pale">🔊 Preview student voice</button></div></div><div class="field" style="margin-top:10px"><label for="studentVoice">Teacher English voice</label><select id="studentVoice"></select><div class="actions"><button id="previewEnglishVoice" class="pale">🔊 Preview English voice</button></div></div><p class="hint" id="voiceHint" aria-live="polite">Looking for the clearest voices available on this device…</p><div class="actions"><button id="testMic" class="pale">Test microphone</button><button id="stopSpeech" class="pale">Stop voice</button></div><div class="status" id="micStatus">Microphone status has not been checked.</div><div class="local-models" id="localModelsSection" aria-live="polite"><div class="cardhead" style="margin-bottom:4px"><h4 style="margin:0;font-size:16px">💻 Local Translation Models</h4><span class="tag">Optional offline helper</span></div><p class="hint" style="margin:0">Models only download when you translate in Teacher mode. If a model cannot load, the existing backup translator stays available.</p><div class="local-models-grid"><div class="model-card"><h5>🇧🇷 Portuguese (EN → PT)</h5><div class="model-repo">Douglasrambo/opus-mt-tc-big-en-pt-onnx</div><div class="model-meter"><span id="ptModelBar"></span></div><div class="status" id="ptModelStatus">Not loaded</div><div class="tiny" id="ptModelDetail" style="margin-top:5px">Waiting for first use.</div></div><div class="model-card"><h5>🇪🇸 Spanish (EN → ES)</h5><div class="model-repo">jmlweb/opus-mt-en-es</div><div class="model-meter"><span id="esModelBar"></span></div><div class="status" id="esModelStatus">Not loaded</div><div class="tiny" id="esModelDetail" style="margin-top:5px">Waiting for first use.</div></div></div></div><p class="hint">On iPad, speech-to-text support depends on the browser and iPadOS version. If the microphone button is unavailable, type a message and tap Translate. Voice playback uses voices available on the device. Preview the options in Teacher & family settings; some devices provide more natural voices than others.</p></section></details>
+<div class="footer">WordWings v6.4 • A kinder, more connected classroom 💜</div></div><div id="toast" class="toast hidden" role="status"></div>
 <script>
 (()=>{
 const $=id=>document.getElementById(id);const langs={
@@ -114,14 +114,286 @@ function translationErrorMessage(error){
   return 'The translation service could not be reached from this browser. Your internet may still be working; please try again.';
 }
 
+
+/* === WordWings Local Translation Manager (Stage 3 Integrated — Transformers.js 4.3.2) === */
+const TRANSFORMERS_CDN = 'https://cdn.jsdelivr.net/npm/@huggingface/transformers@4.3.2';
+class TranslationManager {
+  constructor(options = {}) {
+    this.cdnUrl = options.cdnUrl || TRANSFORMERS_CDN;
+    this._runtimePromise = null;
+    this._runtimeMod = null;
+    this._requestSeq = 0;
+    this._invalidatedUpTo = 0;
+    this._providers = new Map();
+    this._listeners = new Set();
+
+    this.registerProvider('pt-BR', {
+      targetLanguage: 'pt-BR',
+      sourceLanguage: 'en',
+      modelId: 'Douglasrambo/opus-mt-tc-big-en-pt-onnx',
+      prefix: '>>pob<< ',
+      device: 'wasm',
+      dtype: 'q8',
+      maxNewTokens: 256
+    });
+
+    this.registerProvider('es-ES', {
+      targetLanguage: 'es-ES',
+      sourceLanguage: 'en',
+      modelId: 'jmlweb/opus-mt-en-es',
+      prefix: '',
+      device: 'wasm',
+      dtype: 'q8',
+      maxNewTokens: 256
+    });
+  }
+
+  registerProvider(targetLanguage, config) {
+    this._providers.set(targetLanguage, {
+      ...config,
+      pipeline: null,
+      loadPromise: null,
+      state: 'idle',
+      lastError: null,
+      progress: 0,
+      activeTranslations: 0,
+      configMeta: null
+    });
+  }
+
+  _getProvider(targetLanguage) {
+    if (targetLanguage === 'en' || targetLanguage === 'en-US') {
+      return {
+        ok: false,
+        error: {
+          code: 'REVERSE_DIRECTION_UNSUPPORTED',
+          message: 'Reverse translation is handled by the existing classroom service.'
+        }
+      };
+    }
+    const provider = this._providers.get(targetLanguage);
+    if (!provider) {
+      return {
+        ok: false,
+        error: {
+          code: 'UNSUPPORTED_LANGUAGE',
+          message: 'Unsupported targetLanguage: ' + String(targetLanguage)
+        }
+      };
+    }
+    return { ok: true, provider };
+  }
+
+  async _importSharedRuntime() {
+    if (this._runtimeMod) return this._runtimeMod;
+    if (!this._runtimePromise) {
+      this._runtimePromise = (async () => {
+        const mod = await import(this.cdnUrl);
+        if (mod && mod.env) {
+          mod.env.allowLocalModels = false;
+          mod.env.useBrowserCache = true;
+        }
+        this._runtimeMod = mod;
+        return mod;
+      })().catch((err) => {
+        this._runtimePromise = null;
+        throw err;
+      });
+    }
+    return this._runtimePromise;
+  }
+
+  onStatusChange(listener) {
+    if (typeof listener !== 'function') return () => {};
+    this._listeners.add(listener);
+    return () => this._listeners.delete(listener);
+  }
+  _emitStatus(targetLanguage, event = null) {
+    const status = this.getStatus(targetLanguage);
+    this._listeners.forEach((fn) => {
+      try { fn(targetLanguage, status, event); } catch (_) {}
+    });
+  }
+  getStatus(targetLanguage) {
+    const check = this._getProvider(targetLanguage);
+    if (!check.ok) {
+      return {
+        supported: false,
+        targetLanguage,
+        state: 'unsupported',
+        loaded: false,
+        loading: false,
+        translating: false,
+        progress: 0,
+        lastError: check.error
+      };
+    }
+    const p = check.provider;
+    return {
+      supported: true,
+      targetLanguage: p.targetLanguage,
+      sourceLanguage: p.sourceLanguage,
+      modelId: p.modelId,
+      device: p.device,
+      dtype: p.dtype,
+      state: p.state,
+      loaded: p.pipeline !== null,
+      loading: p.loadPromise !== null,
+      translating: p.activeTranslations > 0,
+      progress: p.progress,
+      lastError: p.lastError,
+      configMeta: p.configMeta
+    };
+  }
+
+  async loadModel(targetLanguage, onProgress = null) {
+    const check = this._getProvider(targetLanguage);
+    if (!check.ok) {
+      return { ok: false, text: '', status: this.getStatus(targetLanguage), error: check.error };
+    }
+    const p = check.provider;
+    if (p.pipeline) {
+      return { ok: true, text: '', reused: true, status: this.getStatus(targetLanguage), error: null };
+    }
+    if (p.loadPromise) {
+      return p.loadPromise;
+    }
+    p.state = 'loading';
+    p.lastError = null;
+    p.progress = 0;
+    this._emitStatus(targetLanguage, { phase: 'load-start' });
+
+    const fileProgress = new Map();
+    p.loadPromise = (async () => {
+      try {
+        const { pipeline } = await this._importSharedRuntime();
+        const instance = await pipeline('translation', p.modelId, {
+          device: p.device,
+          dtype: p.dtype,
+          progress_callback: (ev) => {
+            if (ev && typeof ev === 'object' && typeof ev.progress === 'number') {
+              const key = ev.file || ev.name || 'artifact';
+              fileProgress.set(key, Math.max(0, Math.min(100, ev.progress)));
+              const vals = Array.from(fileProgress.values());
+              p.progress = Number((vals.reduce((a, b) => a + b, 0) / Math.max(1, vals.length)).toFixed(1));
+            }
+            if (typeof onProgress === 'function') {
+              try { onProgress(ev, this.getStatus(targetLanguage)); } catch (_) {}
+            }
+            this._emitStatus(targetLanguage, ev);
+          }
+        });
+        p.pipeline = instance;
+        p.loadPromise = null;
+        p.state = 'ready';
+        p.progress = 100;
+        this._emitStatus(targetLanguage, { phase: 'loaded' });
+        const cfg = instance && instance.model && instance.model.config ? instance.model.config : {};
+        const gen = instance && instance.generation_config ? instance.generation_config : (instance && instance.model && instance.model.generation_config ? instance.model.generation_config : {});
+        p.configMeta = {
+          maxPositionEmbeddings: cfg.max_position_embeddings ?? null,
+          eosTokenId: gen.eos_token_id ?? cfg.eos_token_id ?? null
+        };
+        return { ok: true, text: '', reused: false, status: this.getStatus(targetLanguage), error: null };
+      } catch (err) {
+        const error = { code: 'MODEL_LOAD_FAILED', message: (err && err.message) ? err.message : String(err) };
+        p.pipeline = null;
+        p.loadPromise = null;
+        p.state = 'error';
+        p.lastError = error;
+        this._emitStatus(targetLanguage, { phase: 'error' });
+        return { ok: false, text: '', status: this.getStatus(targetLanguage), error };
+      } finally {
+        p.loadPromise = null;
+      }
+    })();
+
+    return p.loadPromise;
+  }
+
+  unloadModel(targetLanguage) {
+    const check = this._getProvider(targetLanguage);
+    if (!check.ok) {
+      return { ok: false, status: this.getStatus(targetLanguage), error: check.error };
+    }
+    const p = check.provider;
+    if (p.activeTranslations > 0) {
+      this.invalidateAllRequests();
+    }
+    p.pipeline = null;
+    p.loadPromise = null;
+    p.state = 'unloaded';
+    p.progress = 0;
+    this._emitStatus(targetLanguage, { phase: 'unloaded' });
+    return { ok: true, status: this.getStatus(targetLanguage), error: null };
+  }
+
+  invalidateAllRequests() {
+    this._invalidatedUpTo = this._requestSeq;
+    return { invalidatedUpTo: this._invalidatedUpTo };
+  }
+
+  cancelRequest(requestId) {
+    if (typeof requestId === 'number' && requestId > this._invalidatedUpTo) {
+      this._invalidatedUpTo = requestId;
+      return true;
+    }
+    return false;
+  }
+
+  async translate(text, targetLanguage, options = {}) {
+    const requestId = ++this._requestSeq;
+    const normalized = String(text ?? '').trim();
+    if (!normalized) {
+      return { ok: false, cancelled: false, requestId, text: '', status: this.getStatus(targetLanguage), error: { code: 'EMPTY_INPUT', message: 'Input text is empty.' } };
+    }
+    const check = this._getProvider(targetLanguage);
+    if (!check.ok) {
+      return { ok: false, cancelled: false, requestId, text: '', status: this.getStatus(targetLanguage), error: check.error };
+    }
+    const p = check.provider;
+    if (!p.pipeline) {
+      const loadRes = await this.loadModel(targetLanguage, options.onProgress);
+      if (!loadRes.ok) {
+        return { ok: false, cancelled: false, requestId, text: '', status: this.getStatus(targetLanguage), error: loadRes.error };
+      }
+    }
+    if (requestId <= this._invalidatedUpTo) {
+      return { ok: false, cancelled: true, stale: true, requestId, text: '', status: this.getStatus(targetLanguage), error: { code: 'REQUEST_INVALIDATED', message: 'Request invalidated before translation.' } };
+    }
+    p.activeTranslations++;
+    try {
+      const prompt = p.prefix + normalized;
+      const res = await p.pipeline(prompt, { max_new_tokens: options.maxNewTokens || p.maxNewTokens });
+      if (requestId <= this._invalidatedUpTo) {
+        return { ok: false, cancelled: true, stale: true, requestId, text: '', status: this.getStatus(targetLanguage), error: { code: 'STALE_RESULT', message: 'Result discarded as stale.' } };
+      }
+      const item = Array.isArray(res) ? res[0] : res;
+      const out = String(item && item.translation_text ? item.translation_text : '').trim();
+      if (!out) {
+        return { ok: false, cancelled: false, requestId, text: '', status: this.getStatus(targetLanguage), error: { code: 'EMPTY_OUTPUT', message: 'Model returned empty translation text.' } };
+      }
+      return { ok: true, cancelled: false, stale: false, requestId, text: out, status: this.getStatus(targetLanguage), error: null };
+    } catch (err) {
+      return { ok: false, cancelled: false, requestId, text: '', status: this.getStatus(targetLanguage), error: { code: 'TRANSLATION_FAILED', message: (err && err.message) ? err.message : String(err) } };
+    } finally {
+      p.activeTranslations = Math.max(0, p.activeTranslations - 1);
+    }
+  }
+}
+const localTranslator = new TranslationManager();
+/* === End WordWings Local Translation Manager === */
+
 async function translate(text,isTeacher){
   text=String(text||'').trim();
   if(!text){toast('Write or say a message first!');return}
   const requestId=++translationRequest;
+  localTranslator.invalidateAllRequests();
   let out='',l=$lang(),target=isTeacher?'teacherTarget':'studentTarget';
+  const targetLang=$('language').value;
   const statusId=isTeacher?'teacherStatus':'studentStatus';
   $(target).textContent='✨ Finding the right words…';
-  let exact=dictionaryLookup(isTeacher?teacherDictionary[$('language').value]:dictionary[$('language').value],text);
+  let exact=dictionaryLookup(isTeacher?teacherDictionary[targetLang]:dictionary[targetLang],text);
   if(exact)out=exact;
   if(!out){
     if(text.length>4500){
@@ -131,13 +403,39 @@ async function translate(text,isTeacher){
       return;
     }
     const from=isTeacher?'en':l.api,to=isTeacher?l.api:'en';
-    try{
-      out=await requestTranslation(text,from,to);
-    }catch(error){
-      if(requestId!==translationRequest)return;
-      $(target).textContent=translationErrorMessage(error);
-      setStatus(statusId,'🌦️ Translation did not complete. Your original message is still here; please try again.','warn');
-      return;
+    let usedLocal=false;
+    if(isTeacher && (targetLang==='pt-BR' || targetLang==='es-ES')){
+      try{
+        const localRes=await localTranslator.translate(text,targetLang,{
+          onProgress:(_ev,st)=>{
+            if(requestId!==translationRequest)return;
+            if(st && st.loading){
+              const pct=Math.round(st.progress||0);
+              setStatus(statusId,pct>0?('✨ Getting classroom helper ready ('+pct+'%)…'):'✨ Getting classroom helper ready…');
+            }
+          }
+        });
+        if(requestId!==translationRequest)return;
+        if(localRes && localRes.ok && localRes.text){
+          out=localRes.text;
+          usedLocal=true;
+        }
+      }catch(_localErr){
+        if(requestId!==translationRequest)return;
+      }
+    }
+    if(!usedLocal){
+      try{
+        if(isTeacher && requestId===translationRequest){
+          setStatus(statusId,'✨ Using backup translation helper…');
+        }
+        out=await requestTranslation(text,from,to);
+      }catch(error){
+        if(requestId!==translationRequest)return;
+        $(target).textContent=translationErrorMessage(error);
+        setStatus(statusId,'🌦️ Translation did not complete. Your original message is still here; please try again.','warn');
+        return;
+      }
     }
   }
   if(requestId!==translationRequest)return;
@@ -155,7 +453,7 @@ async function translate(text,isTeacher){
 function renderHistory(){$('history').innerHTML=history.length?history.map(x=>`<div class="historyitem"><b>${esc(x.from)}</b><span>↳ ${esc(x.to)}</span><small class="tiny">${x.dir} · ${x.time}</small></div>`).join(''):'<p class="hint">Your translations will appear here.</p>'}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function mode(m){$('teacherPanel').classList.toggle('hidden',m!=='teacher');$('studentPanel').classList.toggle('hidden',m!=='student');$('teacherMode').classList.toggle('active',m==='teacher');$('studentMode').classList.toggle('active',m==='student');stopRecognition()}
-$('teacherMode').onclick=()=>mode('teacher');$('studentMode').onclick=()=>mode('student');$('language').onchange=()=>{refreshLanguage();loadVoices();gameRound=1;gameDeck=[];gameDeckLanguage=$('language').value;startGameRound();renderChips()};
+$('teacherMode').onclick=()=>mode('teacher');$('studentMode').onclick=()=>mode('student');$('language').onchange=()=>{++translationRequest;localTranslator.invalidateAllRequests();refreshLanguage();loadVoices();gameRound=1;gameDeck=[];gameDeckLanguage=$('language').value;startGameRound();renderChips()};
 function refreshLanguage(){let l=$lang();$('teacherTargetLabel').textContent=l.name.toUpperCase();$('studentSourceLabel').textContent=l.name.toUpperCase()}
 $('translateTeacher').onclick=()=>translate($('teacherSource').value,true);$('translateStudent').onclick=()=>translate($('studentSource').value,false);$('speakTeacher').onclick=$('replayTeacher').onclick=()=>speak($('teacherTarget').textContent,'target');$('speakStudent').onclick=$('replayStudent').onclick=()=>speak($('studentTarget').textContent,'english');
 let keyboardDictationMode=false,keyboardDictationTimer=null;
@@ -315,6 +613,41 @@ $('playGameWord').onclick=()=>{if(gameItem)speak(gameItem.word,'target')};$('nex
 $('starCount').textContent=stars;updateGameStats();startGameRound();
 function renderChips(){let list=[...phrases[$('language').value],...custom.filter(x=>x.lang===$('language').value).map(x=>x.text)];$('phraseChips').innerHTML='';list.forEach(t=>{let b=document.createElement('button');b.className='chip';b.type='button';b.textContent='🔊 '+t;b.setAttribute('aria-label','Play phrase: '+t);b.onclick=()=>{const meaning=dictionaryLookup(dictionary[$('language').value],t)||'Practice phrase';if(!$('studentPanel').classList.contains('hidden')){$('studentSource').value=t;$('studentTarget').textContent=meaning;}else{$('teacherTarget').textContent=t;$('teacherSource').value=meaning;}setStatus(!$('studentPanel').classList.contains('hidden')?'studentStatus':'teacherStatus','🔊 Playing this classroom phrase.','good');speak(t,'target');};$('phraseChips').appendChild(b)})}
 $('addPhraseToggle').onclick=()=>$('addPhraseArea').classList.toggle('hidden');$('savePhrase').onclick=()=>{let t=$('customPhrase').value.trim();if(!t)return;custom.push({lang:$('language').value,text:t});try{storage.set('ww_custom_phrases',JSON.stringify(custom))}catch(e){}$('customPhrase').value='';renderChips();toast('Your phrase is ready!')};try{custom=JSON.parse(storage.get('ww_custom_phrases','[]'))}catch(e){}$('clearHistory').onclick=()=>{history=[];renderHistory()};
+function mapModelStatusLabel(st){
+  if(!st)return 'Not loaded';
+  if(st.loaded || st.state==='ready')return 'Loaded and ready';
+  if(st.state==='error')return 'Loading failed';
+  if(st.loading || st.state==='loading')return 'Downloading / Loading';
+  if(st.state==='unloaded')return 'Unloaded';
+  return 'Not loaded';
+}
+function renderLocalModelCard(lang,barId,statusId,detailId){
+  const st=localTranslator.getStatus(lang);
+  const pct=Math.max(0,Math.min(100,Number(st.progress||0)));
+  $(barId).style.width=pct+'%';
+  if(st.loaded || st.state==='ready'){
+    setStatus(statusId,'✅ Loaded and ready','good');
+    $(detailId).textContent='Ready for offline Teacher translations.';
+  }else if(st.state==='error'){
+    setStatus(statusId,'⚠️ Loading failed','warn');
+    $(detailId).textContent='Could not load this helper right now. Backup Google translation is still available.';
+  }else if(st.loading || st.state==='loading'){
+    setStatus(statusId,'⏳ Downloading / Loading'+(pct>0?' ('+Math.round(pct)+'%)':''),'');
+    $(detailId).textContent=pct>0?('Preparing classroom helper: '+Math.round(pct)+'%'):'Preparing classroom helper…';
+  }else if(st.state==='unloaded'){
+    setStatus(statusId,'💤 Unloaded','');
+    $(detailId).textContent='Cleared from memory. Will reload only if needed.';
+  }else{
+    setStatus(statusId,'Not loaded','');
+    $(detailId).textContent='Waiting for first use.';
+  }
+}
+function renderLocalModelsSection(){
+  renderLocalModelCard('pt-BR','ptModelBar','ptModelStatus','ptModelDetail');
+  renderLocalModelCard('es-ES','esModelBar','esModelStatus','esModelDetail');
+}
+localTranslator.onStatusChange(()=>renderLocalModelsSection());
+renderLocalModelsSection();
 refreshLanguage();renderChips();renderHistory();
 })();
 </script></body></html>
